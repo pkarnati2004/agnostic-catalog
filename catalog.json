@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 10,
-  "generatedAt": "2026-12-07T18:54:31.277Z",
+  "version": 11,
+  "generatedAt": "2026-12-15T01:09:27.725Z",
   "sources": [
     {
       "id": "terminal-bench",
@@ -64,7 +64,7 @@
       "name": "OpenRouter model list",
       "url": "https://openrouter.ai/api/v1/models",
       "terms": "Public model and pricing API.",
-      "fetchedAt": "2026-12-07"
+      "fetchedAt": "2026-12-15"
     },
     {
       "id": "google-ai-plans",
@@ -1578,12 +1578,12 @@
     },
     {
       "model": "moonshotai/kimi-k2.6",
-      "inputPerMillion": 0.95,
-      "outputPerMillion": 4,
-      "cacheReadPerMillion": 0.16,
+      "inputPerMillion": 0.65,
+      "outputPerMillion": 3.41,
+      "cacheReadPerMillion": 0.15,
       "cacheWritePerMillion": null,
       "source": "openrouter",
-      "asOf": "2026-12-07"
+      "asOf": "2026-12-15"
     },
     {
       "model": "moonshotai/kimi-k2.5",
@@ -1623,21 +1623,21 @@
     },
     {
       "model": "moonshotai/kimi-k3",
-      "inputPerMillion": 0.192,
-      "outputPerMillion": 15.9,
-      "cacheReadPerMillion": 0.182,
+      "inputPerMillion": 1.5,
+      "outputPerMillion": 7.5,
+      "cacheReadPerMillion": 0.15,
       "cacheWritePerMillion": null,
       "source": "openrouter",
-      "asOf": "2026-12-07"
+      "asOf": "2026-12-15"
     },
     {
       "model": "moonshotai/kimi-k3.1-pro",
-      "inputPerMillion": 0.253,
+      "inputPerMillion": 0.21,
       "outputPerMillion": 8.1,
       "cacheReadPerMillion": 0.18,
       "cacheWritePerMillion": null,
       "source": "openrouter",
-      "asOf": "2026-12-07"
+      "asOf": "2026-12-15"
     }
   ]
 }
